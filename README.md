@@ -2,9 +2,7 @@
 
 I'm [Tyler Williams](https://coolsoftware.dev/) (he/him). I'm a senior software engineer at [Infinite Red](https://infinite.red/). If you're looking for special expertise in all things React Native, [hit us up](https://infinite.red/contact).
 
-I'm also one of the core maintainers of [MobX-State-Tree](https://github.com/mobxjs/mobx-state-tree).
-
-I love TypeScript, React, React Native, and local-first data architecture for mobile applications. 
+I'm also one of the core maintainers of [MobX-State-Tree](https://github.com/mobxjs/mobx-state-tree), and I'm building an agentic, headless web host called [ShipSite](https://shipsite.sh) on the side.
 
 I have a Master's in Software Engineering from Regis University, but the most important education I've ever received has come from contributing to open source (it's what I loved about working at [GitLab](https://about.gitlab.com/)).
 
